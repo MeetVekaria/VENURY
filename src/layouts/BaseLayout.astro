@@ -1,0 +1,60 @@
+---
+import "../styles/global.css";
+
+const {
+  title = "Venury",
+  description = "Engineering trust. Delivering scale.",
+} = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="icon" href="/brand/venury-mark.svg" />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/og.png" />
+    <script
+      defer
+      data-domain="venury.in"
+      src="https://plausible.io/js/script.js"></script>
+  </head>
+  <a
+    href="/contact"
+    class="fixed right-4 bottom-4 z-50 rounded-2xl px-4 py-2 bg-accent text-black font-semibold hover:opacity-90 shadow-[0_0_0_1px_var(--base-border)]"
+  >
+    Start a project
+  </a>
+  <body class="min-h-dvh text-base-fg">
+    <header
+      class="max-w-container mx-auto px-6 py-6 flex items-center justify-between"
+    >
+      <a href="/" class="flex items-center gap-3">
+        <img src="/brand/venury-mark.svg" class="h-8 w-8" alt="Venury mark" />
+        <span class="font-semibold tracking-tight">Venury</span>
+      </a>
+      <nav class="flex gap-6 text-base-muted">
+        <a class="hover:text-white" href="/work">Work</a>
+        <a class="hover:text-white" href="/about">About</a>
+        <a class="hover:text-white" href="/contact">Contact</a>
+      </nav>
+    </header>
+    <main class="pb-20">
+      <slot />
+    </main>
+    <footer class="border-t border-base-border">
+      <div
+        class="max-w-container mx-auto px-6 py-8 text-sm text-base-muted flex items-center justify-between"
+      >
+        <p>© {new Date().getFullYear()} Venury. All rights reserved.</p>
+        <a href="/privacy" class="hover:text-white">Privacy</a>
+      </div>
+    </footer>
+  </body>
+
+</html>

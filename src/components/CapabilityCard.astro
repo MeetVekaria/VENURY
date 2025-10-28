@@ -1,0 +1,12 @@
+---
+const { title, children } = Astro.props;
+---
+
+<div
+  class="rounded-2xl border border-base-border bg-base-surface p-5 shadow-card"
+>
+  <h3 class="font-semibold">{title}</h3>
+  <p class="text-sm text-base-muted mt-2">
+    <slot />
+  </p>
+</div>

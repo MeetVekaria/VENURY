@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="About — Venury"
+  description="Principles and people behind Venury."
+>
+  <section class="max-w-container mx-auto px-6 py-10">
+    <h1 class="text-4xl font-bold tracking-tight">We build like owners</h1>
+    <p class="text-base-muted mt-4 max-w-3xl">
+      Venury bridges the gap between ambitious ideas and reliable delivery.
+      Pragmatic architecture, senior engineering judgment, measurable outcomes.
+    </p>
+
+    <div class="mt-8 grid gap-4 sm:grid-cols-2">
+      <div class="rounded-2xl border border-base-border bg-base-surface p-5">
+        <h3 class="font-semibold">Principles</h3>
+        <ul class="list-disc pl-5 text-base-muted mt-2">
+          <li>Do fewer things, better.</li>
+          <li>Design for change, not perfect foresight.</li>
+          <li>Ship small, compound fast.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-base-border bg-base-surface p-5">
+        <h3 class="font-semibold">Expertise</h3>
+        <ul class="list-disc pl-5 text-base-muted mt-2">
+          <li>AI productization & evaluation</li>
+          <li>Distributed systems & cloud</li>
+          <li>Performance & cost engineering</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-8 rounded-2xl border border-base-border bg-base-surface p-5">
+      <h3 class="font-semibold">Who we partner with</h3>
+      <p class="text-base-muted mt-2">
+        Founder-led startups, scale-ups, and enterprise product teams.
+      </p>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3">
+        <img
+          src="/images/infra.png"
+          alt="Cloud and infrastructure"
+          class="rounded-xl border border-base-border w-full h-auto"
+          loading="lazy"
+          width="640"
+          height="360"
+        />
+        <img
+          src="/images/app-ui.png"
+          alt="Application UI"
+          class="rounded-xl border border-base-border w-full h-auto"
+          loading="lazy"
+          width="640"
+          height="360"
+        />
+        <img
+          src="/images/data-pipeline.png"
+          alt="Data pipeline"
+          class="rounded-xl border border-base-border w-full h-auto"
+          loading="lazy"
+          width="640"
+          height="360"
+        />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

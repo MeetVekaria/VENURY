@@ -1,0 +1,108 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Work — Venury"
+  description="Selected projects and case studies."
+>
+  <section class="max-w-container mx-auto px-6 py-10">
+    <h1 class="text-4xl font-bold tracking-tight">Selected work</h1>
+    <p class="text-base-muted mt-2">
+      More available on request. Outcomes over adjectives.
+    </p>
+
+    <!-- Case study 1 -->
+    <article
+      class="mt-8 grid gap-6 lg:grid-cols-[1fr,380px] rounded-2xl border border-base-border bg-base-surface p-6"
+    >
+      <div>
+        <h2 class="text-2xl font-semibold">Realtime AI content pipeline</h2>
+        <div class="mt-2 text-base-muted">
+          Problem: slow content discovery + high cloud spend.<br />
+          Solution: low-latency RAG + vector search with evals and guardrails.<br
+          />
+          Result: 99.95% uptime, 40% cost reduction, sub-200ms responses.
+        </div>
+        <ul class="flex flex-wrap gap-2 mt-4 text-xs text-base-muted">
+          <li class="rounded-full border border-base-border px-2 py-1">AWS</li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            OpenAI/Anthropic
+          </li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Postgres
+          </li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Redis
+          </li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Cloudflare
+          </li>
+        </ul>
+      </div>
+      <img
+        src="/images/obs-dashboard.png"
+        alt="Observability dashboard"
+        class="rounded-2xl border border-base-border w-full h-auto"
+        loading="lazy"
+        width="760"
+        height="520"
+      />
+    </article>
+
+    <!-- Case study 2 -->
+    <article
+      class="mt-6 grid gap-6 lg:grid-cols-[1fr,380px] rounded-2xl border border-base-border bg-base-surface p-6"
+    >
+      <div>
+        <h2 class="text-2xl font-semibold">
+          End-to-end observability modernization
+        </h2>
+        <div class="mt-2 text-base-muted">
+          Problem: unclear incident root-cause, slow MTTR.<br />
+          Solution: unified tracing/metrics/logs, SLO dashboards.<br />
+          Result: MTTR down 62%; error budget tracking live.
+        </div>
+        <ul class="flex flex-wrap gap-2 mt-4 text-xs text-base-muted">
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Kubernetes
+          </li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Grafana
+          </li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Tempo
+          </li>
+          <li class="rounded-full border border-base-border px-2 py-1">Loki</li>
+          <li class="rounded-full border border-base-border px-2 py-1">
+            Sentry
+          </li>
+        </ul>
+      </div>
+      <img
+        src="/images/traces.png"
+        alt="Distributed traces view"
+        class="rounded-2xl border border-base-border w-full h-auto"
+        loading="lazy"
+        width="760"
+        height="520"
+      />
+    </article>
+
+    <div
+      class="mt-10 rounded-2xl border border-base-border p-6 bg-base-surface flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+    >
+      <div>
+        <h3 class="text-2xl font-semibold">Want a deeper dive?</h3>
+        <p class="text-base-muted mt-1">
+          We’ll walk you through architecture, trade-offs, and outcomes.
+        </p>
+      </div>
+      <a
+        href="/contact"
+        class="inline-flex items-center rounded-2xl px-5 py-3 font-semibold bg-accent text-black hover:opacity-90"
+        >Start a project</a
+      >
+    </div>
+  </section>
+</BaseLayout>

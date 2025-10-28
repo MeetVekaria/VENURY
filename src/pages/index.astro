@@ -1,0 +1,72 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/HeroCorporate.astro";
+import Section from "../components/Section.astro";
+import CapabilityCard from "../components/CapabilityCard.astro";
+import Stat from "../components/Stat.astro";
+---
+
+<BaseLayout
+  title="Venury — Engineering trust. Delivering scale."
+  description="Senior engineering for AI, platforms, and products."
+>
+  <!-- HERO (corporate: globe-lines + grid, no gradient blobs) -->
+  <Hero />
+
+  <!-- PROOF STATS (replace with real numbers when ready) -->
+  <Section class="mt-6">
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <Stat value="<200ms" label="model gateway latency" />
+      <Stat value=">=99.95%" label="observed uptime (90d)" />
+      <Stat value="40%" label="infra cost reduction" />
+      <Stat value="3x" label="faster feature delivery" />
+    </div>
+  </Section>
+
+  <!-- CAPABILITIES (Accenture/Cognizant/TCS-style labels) -->
+  <Section class="mt-14">
+    <h2 class="text-3xl font-bold tracking-tight">Capabilities</h2>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mt-4">
+      <CapabilityCard title="Artificial Intelligence & Data"
+        >From pilots to production-ready AI platforms with evals and guardrails.</CapabilityCard
+      >
+      <CapabilityCard title="Cloud & Platform Engineering"
+        >Cloud-native platforms tied to SLOs with observability and IaC.</CapabilityCard
+      >
+      <CapabilityCard title="Product Development"
+        >Reliable web/mobile backends and data pipelines users trust.</CapabilityCard
+      >
+      <CapabilityCard title="Performance & Resilience"
+        >Latency, cost, and reliability improvements at scale.</CapabilityCard
+      >
+    </div>
+  </Section>
+
+  <!-- CASE STUDY HIGHLIGHT (whitepaper-lite summary) -->
+  <Section class="mt-14">
+    <h2 class="text-3xl font-bold tracking-tight">Case study highlight</h2>
+    <p class="mt-2 text-base-muted max-w-3xl">
+      Realtime AI content pipeline → 99.95% uptime, 40% cost reduction,
+      sub‑200ms responses.
+    </p>
+    <a class="inline-block mt-4 text-accent hover:underline" href="/work"
+      >See more work →</a
+    >
+  </Section>
+
+  <!-- CTA STRIP -->
+  <Section class="mt-16">
+    <div
+      class="rounded-2xl border border-base-border p-6 bg-base-surface flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+    >
+      <div>
+        <h3 class="text-2xl font-semibold">Ready to build what lasts?</h3>
+        <p class="text-base-muted mt-1">No SDRs. You talk to an engineer.</p>
+      </div>
+      <a
+        class="inline-flex items-center rounded-2xl px-5 py-3 font-semibold bg-accent text-black hover:opacity-90"
+        href="/contact">Start a project</a
+      >
+    </div>
+  </Section>
+</BaseLayout>

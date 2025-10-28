@@ -1,0 +1,10 @@
+---
+const { value, label } = Astro.props;
+---
+
+<div class="rounded-2xl border border-base-border bg-base-surface p-5">
+  <div class="text-3xl font-bold" style="font-feature-settings:'tnum' 1;">
+    {value}
+  </div>
+  <div class="text-sm text-base-muted mt-1">{label}</div>
+</div>

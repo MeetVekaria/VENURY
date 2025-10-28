@@ -1,0 +1,61 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Contact — Venury" description="Start a project with Venury.">
+  <section class="max-w-container mx-auto px-6 py-10">
+    <h1 class="text-4xl font-bold tracking-tight">Start a project</h1>
+    <p class="text-base-muted mt-2">
+      Tell us your goals. We’ll reply within one business day.
+    </p>
+
+    <form
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      action="/thanks"
+      class="mt-6 grid gap-4 max-w-2xl"
+    >
+      <input type="hidden" name="form-name" value="contact" />
+      <input
+        required
+        name="name"
+        placeholder="Your name"
+        class="w-full rounded-xl bg-base-surface px-4 py-3 ring-1 ring-base-border focus:ring-2 focus:ring-accent outline-none"
+      />
+      <input
+        required
+        type="email"
+        name="email"
+        placeholder="Email"
+        class="w-full rounded-xl bg-base-surface px-4 py-3 ring-1 ring-base-border focus:ring-2 focus:ring-accent outline-none"
+      />
+      <input
+        name="company"
+        placeholder="Company (optional)"
+        class="w-full rounded-xl bg-base-surface px-4 py-3 ring-1 ring-base-border focus:ring-2 focus:ring-accent outline-none"
+      />
+      <textarea
+        required
+        name="message"
+        placeholder="Project goals, timeline, budget"
+        rows="5"
+        class="w-full rounded-xl bg-base-surface px-4 py-3 ring-1 ring-base-border focus:ring-2 focus:ring-accent outline-none"
+      ></textarea>
+      <button
+        class="rounded-xl bg-accent text-black px-5 py-3 font-semibold hover:opacity-90 w-fit"
+        >Send</button
+      >
+    </form>
+
+    <p class="text-base-muted mt-4">
+      Prefer a call?
+      <a
+        class="text-accent hover:underline"
+        href="https://calendly.com/YOURENTRY/20min"
+        target="_blank"
+        rel="noopener">Book a 20-min fit check</a
+      >.
+    </p>
+  </section>
+</BaseLayout>

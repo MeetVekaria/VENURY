@@ -1,0 +1,40 @@
+---
+import Section from "./Section.astro";
+import Button from "./Button.astro";
+---
+
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 hero-grid -z-10"></div>
+  <div class="globe-lines -z-0">
+    <svg
+      viewBox="0 0 1200 600"
+      width="100%"
+      height="100%"
+      preserveAspectRatio="none"
+    >
+      <!-- Simple arcs suggesting global connectivity -->
+      <path d="M-50,520 C300,400 900,400 1250,520" fill="none"></path>
+      <path d="M-50,430 C300,320 900,320 1250,430" fill="none"></path>
+      <path d="M-50,340 C300,240 900,240 1250,340" fill="none"></path>
+      <path d="M-50,250 C300,180 900,180 1250,250" fill="none"></path>
+    </svg>
+  </div>
+  <Section class="pt-16 pb-14">
+    <div
+      class="inline-flex items-center gap-2 rounded-2xl bg-white/5 px-3 py-1.5 ring-1 ring-white/10 text-xs tracking-widest text-base-muted uppercase"
+    >
+      Engineering Partner
+    </div>
+    <h1 class="mt-4 text-5xl sm:text-6xl font-black tracking-tight">
+      Engineering trust. <span class="text-white/70">Delivering scale.</span>
+    </h1>
+    <p class="mt-4 max-w-2xl text-base-muted">
+      We help businesses and startups build resilient AI systems, platforms, and
+      products that perform under real‑world pressure.
+    </p>
+    <div class="mt-8 flex gap-3">
+      <Button href="/contact">Start a project</Button>
+      <Button href="/work" variant="ghost">See our work</Button>
+    </div>
+  </Section>
+</section>
